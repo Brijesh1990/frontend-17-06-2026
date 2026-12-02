@@ -1,0 +1,566 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Sidebar Navigation</title>
+<link rel="stylesheet" href="css/style.css">
+<!-- AOS Animation CSS -->
+<link
+  href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+  rel="stylesheet"
+/>
+
+<!-- Font Awesome Icons -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+</head>
+<body>
+
+<!-- Website Preloader -->
+<div id="preloader">
+    <div class="loader-content">
+        <div class="loader-logo">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <h2>Dream<span>Learning</span>.</h2>
+
+        <div class="loader-spinner"></div>
+
+        <p>Loading your experience...</p>
+    </div>
+</div>
+
+
+<!-- Navbar -->
+<nav class="navbar">
+<div class="logo">
+    <a href="#" class="logo">
+    <span class="logo-icon">
+        <i class="fa-solid fa-code"></i>
+    </span>
+    <span class="logo-text">Dream<span>Learning</span>.</span>
+</a>
+</div>
+<!-- Desktop Menu -->
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<!-- Mobile Menu Button -->
+<button class="menu-toggle" id="openMenu"
+aria-label="Open navigation"
+aria-expanded="false">
+☰
+</button>
+
+</nav>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Right Sidebar -->
+<aside class="sidebar" id="sidebar"
+aria-label="Mobile navigation"
+aria-hidden="true">
+
+<div class="sidebar-header">
+<h2>Menu</h2>
+
+<button class="close-btn" id="closeMenu"
+aria-label="Close navigation">
+&times;
+</button>
+</div>
+
+<ul class="sidebar-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Portfolio</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</aside>
+
+<!-- sliders -->
+<div class="slider-container">
+<div class="slides" id="slides">
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200" alt="Nature">
+</div>
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200" alt="Mountain">
+</div>
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200" alt="Beach">
+</div>
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=1200" alt="Forest">
+</div>
+</div>
+<button class="prev" onclick="prevSlide()">❮</button>
+<button class="next" onclick="nextSlide()">❯</button>
+<div class="dots" id="dots"></div>
+</div>
+
+
+<!-- ================= CONTENT SECTION ================= -->
+
+<!-- Welcome Section -->
+<section class="welcome-section">
+
+    <div class="section-container">
+
+        <div class="welcome-content" data-aos="fade-up">
+
+            <span class="subtitle">WELCOME TO MY WEBSITE</span>
+
+            <h1>Build Your Dream Website With
+                <span>Modern Technology</span>
+            </h1>
+
+            <p>
+                We create beautiful, responsive and user-friendly
+                websites with modern technologies. Explore our
+                services and discover how we can help your business
+                grow online.
+            </p>
+
+            <div class="welcome-buttons">
+                <a href="#services" class="btn-primary">
+                    Explore Services
+                </a>
+
+                <a href="#contact" class="btn-outline">
+                    Contact Us
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- About Section -->
+<section class="about-section" id="about">
+
+    <div class="section-container about-grid">
+
+        <div class="about-image" data-aos="fade-right">
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                alt="Website Development"
+            >
+
+            <div class="experience-box">
+                <h2>100%</h2>
+                <p>Customer Satisfaction</p>
+            </div>
+
+        </div>
+
+        <div class="about-content" data-aos="fade-left">
+
+            <span class="subtitle">ABOUT OUR COMPANY</span>
+
+            <h2>We Create Digital Experiences That Matter</h2>
+
+            <p>
+                Our mission is to deliver high-quality digital
+                solutions that help businesses establish a strong
+                online presence.
+            </p>
+
+            <p>
+                From modern website design to responsive development,
+                we focus on creativity, performance and user experience.
+            </p>
+
+            <ul class="about-list">
+                <li><i class="fa-solid fa-circle-check"></i> Responsive Website Design</li>
+                <li><i class="fa-solid fa-circle-check"></i> Modern UI/UX Development</li>
+                <li><i class="fa-solid fa-circle-check"></i> SEO Friendly Websites</li>
+                <li><i class="fa-solid fa-circle-check"></i> Professional Support</li>
+            </ul>
+
+            <a href="#contact" class="btn-primary">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Services Section -->
+<section class="services-section" id="services">
+
+    <div class="section-container">
+
+        <div class="section-heading" data-aos="fade-up">
+
+            <span class="subtitle">WHAT WE DO</span>
+
+            <h2>Our Professional Services</h2>
+
+            <p>
+                We provide innovative digital services to grow
+                your business and achieve your goals.
+            </p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Build fast, secure and responsive websites
+                    using modern web technologies.
+                </p>
+
+                <a href="#contact">Read More <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+
+                <h3>UI/UX Design</h3>
+
+                <p>
+                    Create attractive and user-friendly interfaces
+                    with excellent user experiences.
+                </p>
+
+                <a href="#contact">Read More <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                </div>
+
+                <h3>Responsive Design</h3>
+
+                <p>
+                    Make your website look beautiful on mobile,
+                    tablet, laptop and desktop devices.
+                </p>
+
+                <a href="#contact">Read More <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+
+                <h3>Database Management</h3>
+
+                <p>
+                    Organize, manage and maintain your business
+                    data with reliable database solutions.
+                </p>
+
+                <a href="#contact">Read More <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    Improve your online presence and reach
+                    more customers through digital marketing.
+                </p>
+
+                <a href="#contact">Read More <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <h3>Technical Support</h3>
+
+                <p>
+                    Get professional technical assistance
+                    and ongoing website support.
+                </p>
+
+                <a href="#contact">Read More <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Statistics Section -->
+<section class="stats-section">
+
+    <div class="section-container stats-grid">
+
+        <div class="stat-box" data-aos="fade-up">
+            <i class="fa-solid fa-users"></i>
+            <h2>500+</h2>
+            <p>Happy Clients</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h2>250+</h2>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="200">
+            <i class="fa-solid fa-award"></i>
+            <h2>15+</h2>
+            <p>Professional Awards</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-solid fa-clock"></i>
+            <h2>10+</h2>
+            <p>Years Experience</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+
+    <div class="section-container">
+
+        <div class="section-heading" data-aos="fade-up">
+
+            <span class="subtitle">GET IN TOUCH</span>
+
+            <h2>Let's Work Together</h2>
+
+            <p>
+                Have a project in mind? Send us a message.
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info" data-aos="fade-right">
+
+                <h3>Contact Information</h3>
+
+                <p>Feel free to contact us for any queries or support.</p>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Our Location</h4>
+                        <p>Your City, India</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email Address</h4>
+                        <p>info@example.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>+91 98765 43210</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <form class="contact-form" id="contactForm" data-aos="fade-left">
+
+                <div class="form-row">
+
+                    <input type="text" placeholder="Your Name" required>
+
+                    <input type="email" placeholder="Your Email" required>
+
+                </div>
+
+                <input type="text" placeholder="Subject" required>
+
+                <textarea rows="6" placeholder="Write Your Message..." required></textarea>
+
+                <button type="submit" class="btn-primary">
+                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer">
+
+    <div class="section-container">
+
+        <div class="footer-grid">
+
+            <!-- Footer About -->
+            <div class="footer-about" data-aos="fade-up">
+
+                <h2>MyWebsite<span>.</span></h2>
+
+                <p>
+                    We provide modern, creative and professional
+                    digital solutions to help businesses grow
+                    and succeed in the digital world.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-links" data-aos="fade-up" data-aos-delay="100">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Services -->
+            <div class="footer-links" data-aos="fade-up" data-aos-delay="200">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">UI/UX Design</a></li>
+                    <li><a href="#services">Digital Marketing</a></li>
+                    <li><a href="#services">Technical Support</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Newsletter -->
+            <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="300">
+
+                <h3>Newsletter</h3>
+
+                <p>
+                    Subscribe to get our latest updates and news.
+                </p>
+
+                <form id="newsletterForm">
+                    <input type="email" placeholder="Enter Your Email" required>
+
+                    <button type="submit" aria-label="Subscribe">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <p id="newsletterMessage" class="newsletter-message"></p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 MyWebsite. All Rights Reserved.
+            </p>
+
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- AOS Library -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
