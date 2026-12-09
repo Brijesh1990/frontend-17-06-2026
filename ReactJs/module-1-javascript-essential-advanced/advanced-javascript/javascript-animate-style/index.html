@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Responsive Website</title>
+<!-- Tailwind CSS 4 -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<!-- AOS CSS (optional) -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<!-- animate style -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+<!-- custom css -->
+ <link rel="stylesheet" href="animate.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+<!-- Header / Navbar -->
+<header class="bg-white shadow-md top-0 sticky z-5 header" data-aos="fade-up">
+<nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center flex-wrap gap-4">
+
+<a href="#" class="text-2xl font-bold text-blue-600 logo">
+MyWebsite.
+</a>
+
+<div class="flex flex-wrap items-center gap-5 text-sm font-medium">
+<a href="#home" class="hover:text-blue-600">Home</a>
+<a href="#about" class="hover:text-blue-600">About</a>
+<a href="#services" class="hover:text-blue-600">Services</a>
+<a href="#contact" class="hover:text-blue-600">Contact</a>
+</div>
+
+<a href="#contact"
+class="hidden sm:inline-block bg-blue-600 text-white px-5 py-2.5 rounded-lg hover:bg-blue-700 transition">
+Get Started
+</a>
+</nav>
+</header>
+
+
+<!-- Hero Banner -->
+<section id="home" class="bg-gradient-to-r from-blue-700 to-indigo-600 text-white">
+<div class="max-w-7xl mx-auto px-6 py-24 text-center" data-aos="fade-up">
+
+<span class="bg-white/20 px-4 py-2 rounded-full text-sm">
+Welcome to Our Website
+</span>
+
+<h1 class="text-4xl md:text-6xl font-bold mt-8 leading-tight">
+Build Something <br>
+<span class="text-yellow-300">Amazing Today</span>
+</h1>
+
+<p class="max-w-2xl mx-auto mt-6 text-blue-100 text-lg">
+Discover creative solutions, modern designs and powerful
+digital experiences for your business.
+</p>
+
+<div class="mt-9 flex flex-wrap justify-center gap-4">
+<a href="#about"
+class="bg-white text-blue-700 px-7 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+Explore More
+</a>
+
+<a href="#contact"
+class="border border-white px-7 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-700 transition">
+Contact Us
+</a>
+</div>
+
+</div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="py-20 px-6" data-aos="fade-up">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+<span class="text-blue-600 font-semibold uppercase tracking-wider text-sm">
+About Us
+</span>
+
+<h2 class="text-3xl md:text-4xl font-bold mt-3">
+We Create Modern Digital Experiences
+</h2>
+
+<p class="text-gray-600 mt-5 leading-7">
+We focus on creating beautiful, responsive and user-friendly
+websites. Our goal is to provide modern digital solutions
+that help businesses grow.
+</p>
+
+<a href="#services"
+class="inline-block mt-7 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+Learn More
+</a>
+</div>
+
+<div class="bg-blue-100 rounded-2xl p-8">
+<div class="bg-white rounded-xl shadow-lg p-8 text-center">
+<div class="text-6xl mb-4">🚀</div>
+<h3 class="text-2xl font-bold">Creative Ideas</h3>
+<p class="text-gray-500 mt-3">
+Turning your ideas into beautiful digital experiences.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- Services Section -->
+<section id="services" class="bg-white py-20 px-6" data-aos="fade-down">
+<div class="max-w-7xl mx-auto">
+
+<div class="text-center mb-14">
+<span class="text-blue-600 font-semibold uppercase text-sm">
+What We Do
+</span>
+
+<h2 class="text-3xl md:text-4xl font-bold mt-3">
+Our Services
+</h2>
+
+<p class="text-gray-500 mt-4">
+Explore our range of professional services.
+</p>
+</div>
+
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<div class="p-8 rounded-2xl bg-gray-50 hover:shadow-xl transition border border-gray-100">
+<div class="text-4xl mb-5">💻</div>
+<h3 class="text-xl font-bold">Web Development</h3>
+<p class="text-gray-600 mt-3 leading-7">
+Modern and responsive websites built with the latest technologies.
+</p>
+</div>
+
+<div class="p-8 rounded-2xl bg-gray-50 hover:shadow-xl transition border border-gray-100">
+<div class="text-4xl mb-5">🎨</div>
+<h3 class="text-xl font-bold">Web Design</h3>
+<p class="text-gray-600 mt-3 leading-7">
+Beautiful and user-friendly designs for your digital presence.
+</p>
+</div>
+
+<div class="p-8 rounded-2xl bg-gray-50 hover:shadow-xl transition border border-gray-100">
+<div class="text-4xl mb-5">📱</div>
+<h3 class="text-xl font-bold">Responsive Design</h3>
+<p class="text-gray-600 mt-3 leading-7">
+Websites that look great on mobile, tablet and desktop devices.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- Contact Banner -->
+<section id="contact" class="bg-blue-600 py-16 px-6 text-center text-white" data-aos="fade-up"> 
+<div class="max-w-3xl mx-auto">
+<h2 class="text-3xl md:text-4xl font-bold">
+Ready to Get Started?
+</h2>
+
+<p class="mt-4 text-blue-100">
+Let's work together and create something amazing.
+</p>
+
+<a href="mailto:hello@example.com"
+class="inline-block mt-7 bg-white text-blue-700 px-7 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+Contact Us
+</a>
+</div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-10 px-6" data-aos="fade-down">
+<div class="max-w-7xl mx-auto">
+
+<div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
+
+<div>
+<h2 class="text-2xl font-bold text-white">MyWebsite.</h2>
+<p class="mt-4 text-gray-400 leading-7">
+Creating modern and meaningful digital experiences
+for everyone.
+</p>
+</div>
+
+<div>
+<h3 class="text-white font-semibold text-lg">Quick Links</h3>
+<ul class="mt-4 space-y-3">
+<li><a href="#home" class="hover:text-white">Home</a></li>
+<li><a href="#about" class="hover:text-white">About</a></li>
+<li><a href="#services" class="hover:text-white">Services</a></li>
+<li><a href="#contact" class="hover:text-white">Contact</a></li>
+</ul>
+</div>
+
+<div>
+<h3 class="text-white font-semibold text-lg">Contact Info</h3>
+<p class="mt-4 text-gray-400">Email: hello@example.com</p>
+<p class="mt-3 text-gray-400">Phone: +91 98765 43210</p>
+</div>
+
+</div>
+
+<div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500">
+© 2026 MyWebsite. All Rights Reserved.
+</div>
+
+</div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+</body>
+</html>

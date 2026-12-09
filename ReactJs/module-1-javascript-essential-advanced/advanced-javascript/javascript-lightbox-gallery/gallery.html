@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Responsive Website</title>
+
+<!-- Tailwind CSS 4 -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+<!-- Animate CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="animate.css">
+
+<!-- Lightbox2 CSS -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+<style>
+.gallery-item {
+overflow: hidden;
+border-radius: 12px;
+}
+
+.gallery-item img {
+width: 100%;
+height: 260px;
+object-fit: cover;
+transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+transform: scale(1.08);
+}
+
+.gpreview {
+cursor: zoom-in;
+}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Header -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+<nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center flex-wrap gap-4">
+
+<a href="#" class="text-2xl font-bold text-blue-600">
+MyWebsite.
+</a>
+
+<div class="flex flex-wrap items-center gap-5 text-sm font-medium">
+<a href="index.html" class="hover:text-blue-600">Home</a>
+<a href="#about" class="hover:text-blue-600">About</a>
+<a href="#services" class="hover:text-blue-600">Services</a>
+<a href="gallery.html" class="hover:text-blue-600">Gallery</a>
+<a href="contact.html" class="hover:text-blue-600">Contact</a>
+</div>
+
+<a href="#contact"
+class="hidden sm:inline-block bg-blue-600 text-white px-5 py-2.5 rounded-lg hover:bg-blue-700 transition">
+Get Started
+</a>
+
+</nav>
+</header>
+
+
+<!-- Gallery Section -->
+<section id="gallery" class="py-20 px-6 bg-gray-50">
+
+    <div class="max-w-7xl mx-auto">
+
+        <!-- Heading -->
+        <div class="text-center mb-12">
+            <span class="text-blue-600 font-semibold uppercase tracking-wider text-sm">
+                Our Portfolio
+            </span>
+
+            <h2 class="text-3xl md:text-4xl font-bold mt-3">
+                Our Image Gallery
+            </h2>
+
+            <p class="text-gray-500 mt-4 max-w-xl mx-auto">
+                Explore our collection of beautiful images.
+                Click any image to view it in full screen.
+            </p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Image 1 -->
+            <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=90"
+               data-lightbox="mygallery"
+               data-title="Web Development">
+
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80"
+                    alt="Web Development"
+                    class="w-full h-64 object-cover rounded-xl cursor-zoom-in hover:scale-105 transition duration-300">
+            </a>
+
+            <!-- Image 2 -->
+            <a href="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=90"
+               data-lightbox="mygallery"
+               data-title="Creative Workspace">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80"
+                    alt="Creative Workspace"
+                    class="w-full h-64 object-cover rounded-xl cursor-zoom-in hover:scale-105 transition duration-300">
+            </a>
+
+            <!-- Image 3 -->
+            <a href="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=90"
+               data-lightbox="mygallery"
+               data-title="Digital Technology">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=90"
+                    alt="Digital Technology"
+                    class="w-full h-64 object-cover rounded-xl cursor-zoom-in hover:scale-105 transition duration-300">
+            </a>
+
+            <!-- Image 4 -->
+            <a href="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=90"
+               data-lightbox="mygallery"
+               data-title="Office Interior">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=80"
+                    alt="Office Interior"
+                    class="w-full h-64 object-cover rounded-xl cursor-zoom-in hover:scale-105 transition duration-300">
+            </a>
+
+            <!-- Image 5 -->
+            <a href="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=90"
+               data-lightbox="mygallery"
+               data-title="Creative Office">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80"
+                    alt="Creative Office"
+                    class="w-full h-64 object-cover rounded-xl cursor-zoom-in hover:scale-105 transition duration-300">
+            </a>
+
+            <!-- Image 6 -->
+            <a href="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1600&q=90"
+               data-lightbox="mygallery"
+               data-title="Team Collaboration">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=600&q=80"
+                    alt="Team Collaboration"
+                    class="w-full h-64 object-cover rounded-xl cursor-zoom-in hover:scale-105 transition duration-300">
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-10 px-6">
+
+<div class="max-w-7xl mx-auto">
+
+<div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
+
+<div>
+<h2 class="text-2xl font-bold text-white">MyWebsite.</h2>
+
+<p class="mt-4 text-gray-400 leading-7">
+Creating modern and meaningful digital experiences
+for everyone.
+</p>
+</div>
+
+<div>
+<h3 class="text-white font-semibold text-lg">Quick Links</h3>
+
+<ul class="mt-4 space-y-3">
+<li><a href="index.html" class="hover:text-white">Home</a></li>
+<li><a href="#about" class="hover:text-white">About</a></li>
+<li><a href="#services" class="hover:text-white">Services</a></li>
+<li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+<li><a href="#contact" class="hover:text-white">Contact</a></li>
+</ul>
+</div>
+
+<div>
+<h3 class="text-white font-semibold text-lg">Contact Info</h3>
+
+<p class="mt-4 text-gray-400">Email: hello@example.com</p>
+<p class="mt-3 text-gray-400">Phone: +91 98765 43210</p>
+</div>
+
+</div>
+
+<div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500">
+© 2026 MyWebsite. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- jQuery -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!-- Lightbox2 JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+<script>
+    // AOS Initialization
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+
+    // Lightbox Configuration
+    lightbox.option({
+        'resizeDuration': 300,
+        'wrapAround': true,
+        'albumLabel': 'Image %1 of %2',
+        'fadeDuration': 300,
+        'imageFadeDuration': 300,
+        'disableScrolling': true
+    });
+</script>
