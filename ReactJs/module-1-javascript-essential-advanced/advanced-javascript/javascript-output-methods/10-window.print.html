@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Invoice</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #f1f5f9;
+padding: 30px;
+color: #333;
+}
+
+.invoice {
+max-width: 850px;
+margin: auto;
+background: white;
+padding: 40px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 3px solid #2563eb;
+padding-bottom: 20px;
+}
+
+.logo h2 {
+color: #2563eb;
+font-size: 28px;
+}
+
+.logo p {
+color: #777;
+margin-top: 5px;
+}
+
+.invoice-title h1 {
+color: #2563eb;
+font-size: 35px;
+}
+
+.details {
+display: flex;
+justify-content: space-between;
+margin: 30px 0;
+gap: 20px;
+}
+
+.details h3 {
+margin-bottom: 10px;
+color: #2563eb;
+}
+
+.details p {
+margin: 5px 0;
+color: #555;
+font-size: 14px;
+}
+
+.invoice-info {
+background: #eff6ff;
+padding: 15px;
+display: flex;
+justify-content: space-between;
+margin-bottom: 25px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th {
+background: #2563eb;
+color: white;
+padding: 13px;
+text-align: left;
+}
+
+td {
+padding: 13px;
+border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+background: #f8fafc;
+}
+
+.text-right {
+text-align: right;
+}
+
+.summary {
+width: 300px;
+margin-left: auto;
+margin-top: 25px;
+}
+
+.summary div {
+display: flex;
+justify-content: space-between;
+padding: 9px 0;
+}
+
+.grand-total {
+color: #2563eb;
+font-size: 20px;
+font-weight: bold;
+border-top: 2px solid #2563eb;
+margin-top: 8px;
+padding-top: 15px !important;
+}
+
+.footer {
+margin-top: 50px;
+border-top: 1px solid #ddd;
+padding-top: 20px;
+display: flex;
+justify-content: space-between;
+}
+
+.signature {
+text-align: center;
+padding-top: 25px;
+}
+
+.signature p {
+border-top: 1px solid #333;
+padding-top: 8px;
+}
+
+.buttons {
+text-align: center;
+margin: 25px;
+}
+
+button {
+padding: 12px 25px;
+background: #2563eb;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+}
+
+button:hover {
+background: #1d4ed8;
+}
+
+@media print {
+body {
+background: white;
+padding: 0;
+}
+
+.invoice {
+box-shadow: none;
+}
+
+.buttons {
+display: none;
+}
+}
+
+@media(max-width:600px) {
+body {
+padding: 10px;
+}
+
+.invoice {
+padding: 20px;
+}
+
+.details {
+flex-direction: column;
+}
+
+.header {
+gap: 10px;
+}
+
+table {
+font-size: 12px;
+}
+
+th, td {
+padding: 8px 4px;
+}
+
+.summary {
+width: 100%;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="invoice">
+
+<div class="header">
+<div class="logo">
+<h2>ABC COMPANY</h2>
+<p>Professional Business Solutions</p>
+</div>
+
+<div class="invoice-title">
+<h1>INVOICE</h1>
+</div>
+</div>
+
+<div class="details">
+<div>
+<h3>From:</h3>
+<p><b>ABC Technologies</b></p>
+<p>Surat, Gujarat, India</p>
+<p>Phone: +91 9876543210</p>
+<p>GSTIN: 24ABCDE1234F1Z5</p>
+</div>
+
+<div>
+<h3>Bill To:</h3>
+<p><b>John Smith</b></p>
+<p>Mumbai, Maharashtra</p>
+<p>Email: john@example.com</p>
+<p>Phone: +91 9876543211</p>
+</div>
+</div>
+
+<div class="invoice-info">
+<p><b>Invoice No:</b> INV-001</p>
+<p><b>Date:</b> 14/12/2026</p>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>Item Description</th>
+<th>Qty</th>
+<th>Price</th>
+<th class="text-right">Total</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Website Design</td>
+<td>1</td>
+<td>₹15,000</td>
+<td class="text-right">₹15,000</td>
+</tr>
+
+<tr>
+<td>Hosting Service</td>
+<td>2</td>
+<td>₹2,000</td>
+<td class="text-right">₹4,000</td>
+</tr>
+
+<tr>
+<td>Maintenance</td>
+<td>1</td>
+<td>₹3,000</td>
+<td class="text-right">₹3,000</td>
+</tr>
+</tbody>
+</table>
+
+<div class="summary">
+<div>
+<span>Subtotal:</span>
+<b>₹22,000</b>
+</div>
+
+<div>
+<span>GST (18%):</span>
+<b>₹3,960</b>
+</div>
+
+<div class="grand-total">
+<span>Grand Total:</span>
+<span>₹25,960</span>
+</div>
+</div>
+
+<div class="footer">
+<div>
+<h3>Thank You!</h3>
+<p>Thank you for your business.</p>
+<p>Payment Terms: Within 15 days.</p>
+</div>
+
+<div class="signature">
+<p>Authorized Signature</p>
+</div>
+</div>
+
+</div>
+
+<div class="buttons">
+<button onclick="test()">Print Invoice / Save PDF</button>
+</div>
+
+<script>
+function test()
+{
+window.print();    
+}    
+</script>
+</body>
+</html>

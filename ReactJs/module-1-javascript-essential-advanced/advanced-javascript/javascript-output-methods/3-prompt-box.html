@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<script>
+function add()
+{
+var a=parseInt(prompt('Enter a Numbers :'))
+var b=parseInt(prompt('Enter b Numbers :'))
+var c=a+b;
+document.getElementById("res").innerHTML="THe additions of Numbers is :"+c;
+} 
+
+function mult()
+{
+var a=parseInt(prompt('Enter a Numbers :'))
+var b=parseInt(prompt('Enter b Numbers :'))
+var c=a*b;
+document.getElementById("res").innerHTML="THe multiplication of Numbers is :"+c;
+} 
+function subs()
+{
+var a=parseInt(prompt('Enter a Numbers :'))
+var b=parseInt(prompt('Enter b Numbers :'))
+var c=a-b;
+document.getElementById("res").innerHTML="THe substraction of Numbers is :"+c;
+} 
+</script>
+</head>
+<body>
+
+<button type="button" onclick="add()">Additions</button>
+<button type="button" onclick="subs()">Substraction</button>
+<button type="button" onclick="mult()">Multiplication</button>
+<br><br>
+<p id="res"></p>
+</body>
+</html>

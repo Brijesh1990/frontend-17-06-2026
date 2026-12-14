@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<script>
+function display()
+{    
+var a=parseInt(document.getElementById("a").value);
+var b=parseInt(document.getElementById("b").value);    
+var c=a+b;
+document.getElementById("res").innerHTML="Additions of Numbers is : "+c
+}
+</script>
+</head>
+<body>
+
+<center>
+<form method="post">
+Enter a values : <input type="text" id="a">
+<br><br>
+Enter b values : <input type="text" id="b">
+<br><br>
+<button type="button" onclick="display()">Additions</button>
+</form>    
+<p id="res"></p>
+</center>
+</body>
+</html>
