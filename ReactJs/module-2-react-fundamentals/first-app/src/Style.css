@@ -1,0 +1,13 @@
+body 
+{
+background-color: cadetblue;    
+}
+h1,h2,h3 
+{
+color: blue;
+font-size: 45px;    
+}
+h1 
+{
+animation: 2s infinite heartBeat;    
+}
